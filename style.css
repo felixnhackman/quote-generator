@@ -1,0 +1,66 @@
+body{
+
+    background: lightblue;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color:teal
+
+
+
+}
+
+
+
+.container{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 1000px;
+    width: 800px;
+    padding:50px;
+    gap: 20px;
+
+
+   
+}
+
+.quotes{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center ;
+    background: whitesmoke;
+    border-radius: 30px;
+    padding:40px;
+    text-align: center;
+
+
+
+} 
+
+.quote,.author{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: -1px;
+    font-size: 20px;
+    color:teal
+
+
+   
+}
+
+
+
+@media (max-width:480px){
+    .quote,.author{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    letter-spacing: -1px;
+    font-size: 18px;
+}
+
+
+}
